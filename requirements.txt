@@ -6,5 +6,5 @@ SQLAlchemy==2.0.29
 PyMySQL==1.1.0
 cryptography==42.0.7
 qrcode==7.4.2
-Pillow==10.2.0
+Pillow
 requests==2.31.0
